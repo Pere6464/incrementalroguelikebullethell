@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c1gnntkf6ggab"]
+
+[sub_resource type="TileSet" id="TileSet_rvyjf"]
+
+[node name="game" type="Node2D" unique_id=1258176178]
+
+[node name="TileMap" type="TileMap" parent="." unique_id=337159683]
+tile_set = SubResource("TileSet_rvyjf")
+format = 2
